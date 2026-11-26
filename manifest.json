@@ -1,11 +1,13 @@
 {
+    "id": "/lyricsfox-webapp/",
     "name": "Lyrics Fox",
     "short_name": "Lyrics Fox",
-    "start_url": ".",
+    "start_url": "/lyricsfox-webapp/",
+    "scope": "/lyricsfox-webapp/",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Create, manage, and share your song lyrics with ease. Lyrics Fox is a web application that allows you to write, edit, and organize your lyrics in a user-friendly interface.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
