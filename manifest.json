@@ -1,8 +1,8 @@
 {
-    "id": "/lyricsfox-webapp/",
+    "id": "/lyricsfox-webapp/?v=2",
     "name": "Lyrics Fox",
     "short_name": "Lyrics Fox",
-    "start_url": "/lyricsfox-webapp/",
+    "start_url": "/lyricsfox-webapp/?v=2",
     "scope": "/lyricsfox-webapp/",
     "display": "standalone",
     "background_color": "#0175C2",

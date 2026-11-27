@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -27,11 +28,11 @@
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" href="favicon.png" />
 
   <title>Lyrics Fox</title>
-  <link rel="manifest" href="manifest.json">
-  
+  <link rel="manifest" href="manifest.json?v=2">
+
   <!-- ─────────────────────────────────────────────────────────────────────
        PDF.js – required by the pdfx package for PDF rendering on the web.
        Pin to the same major version as the pdfx dependency expects (3.x).
@@ -43,6 +44,7 @@
       "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
   </script>
 </head>
+
 <body>
   <!--
     You can customize the "flutter_bootstrap.js" script.
@@ -52,13 +54,14 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-    <!-- This script installs a service worker to speed up the loading of the
+  <!-- This script installs a service worker to speed up the loading of the
        app on subsequent visits. We only load the service worker in production
        (when the build is run with `flutter build web`).
   -->
   <script>
-    const serviceWorkerVersion = "949153601" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+    const serviceWorkerVersion = "1495016634" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
   </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
+
 </html>
